@@ -79,6 +79,7 @@ A full-stack personal finance management application that helps users track inco
 ### Frontend
 - HTML5
 - CSS3
+- Java Script
 - Vanilla JavaScript
 - Fetch API
 - Responsive UI
